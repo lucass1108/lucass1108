@@ -1,6 +1,10 @@
 # Lucas Barbosa Pedro
 
-Estudante de ADS (UNIFECAF, 2º semestre) com foco em **estágio/Jovem Aprendiz em TI** (suporte, dados, desenvolvimento). Medalhista CUCO/USP (ouro), OBMEP e OMASP.
+Estudante de ADS (UNIFECAF, 2º semestre, previsão de formatura em jul/2028), de Taboão da Serra/SP, com foco em **estágio/Jovem Aprendiz em TI** (suporte, dados, desenvolvimento). Medalhista CUCO/USP (ouro), OBMEP e OMASP.
+
+## Formação e cursos
+- Análise e Desenvolvimento de Sistemas — UNIFECAF (previsão de formatura: jul/2028)
+- Cibersegurança do Zero à Prática — DIO/Santander, 37h, concluído em 2026
 
 ## Stack
 Python · SQL · Flask · MySQL · Git · HTML/CSS · Windows · Redes · Linux
